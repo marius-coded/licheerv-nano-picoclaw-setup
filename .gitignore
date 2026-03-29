@@ -1,0 +1,52 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# Backup files
+*.bak
+*.backup
+*.tar.gz
+*.zip
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Configuration with sensitive data (users should create their own)
+config.json
+*.secret
+*.key
+.env
+
+# Node modules (if any Node.js tools are added)
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Shell history
+.bash_history
+.zsh_history
+
+# System files
+desktop.ini

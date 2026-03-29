@@ -1,0 +1,117 @@
+{
+  "session": {
+    "dm_scope": "per-channel-peer"
+  },
+  "agents": {
+    "defaults": {
+      "workspace": "/root/.picoclaw/workspace",
+      "restrict_to_workspace": true,
+      "allow_read_outside_workspace": false,
+      "provider": "kilo-free",
+      "model_name": "kilo-free",
+      "max_tokens": 32768,
+      "max_tool_iterations": 50,
+      "summarize_message_threshold": 20,
+      "summarize_token_percent": 75
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "token": "YOUR_TELEGRAM_BOT_TOKEN",
+      "base_url": "",
+      "proxy": "",
+      "allow_from": [
+        "YOUR_TELEGRAM_USER_ID"
+      ],
+      "group_trigger": {},
+      "typing": {
+        "enabled": true
+      },
+      "placeholder": {
+        "enabled": true,
+        "text": "Thinking... 💭"
+      },
+      "reasoning_channel_id": ""
+    },
+    "discord": {
+      "enabled": false,
+      "token": "",
+      "proxy": "",
+      "allow_from": [],
+      "mention_only": false,
+      "group_trigger": {},
+      "typing": {},
+      "placeholder": {},
+      "reasoning_channel_id": ""
+    }
+  },
+  "model_list": [
+    {
+      "model_name": "kilo-free",
+      "model": "openai/kilo-auto/free",
+      "api_base": "https://api.kilo.ai/api/gateway",
+      "api_key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbnYiOiJwcm9kdWN0aW9uIiwia2lsb1VzZXJJZCI6Ijg1Zjg4NTliLWEzYmYtNDg2NS1hZjAyLWE4NjYyYWE0ZjJkMSIsImFwaVRva2VuUGVwcGVyIjoiNTIxNWIxMmQtMzEzNi00NDQ2LWIxM2QtZTdlZTEwMmQzMzg5IiwidmVyc2lvbiI6MywiaWF0IjoxNzczOTY2MzQ4LCJleHAiOjE5MzE2NDYzNDh9.OUvCUt84rZ_pBHXuqwUd9IaGCMv48RDQgKVzT0nETnc"
+    },
+    {
+      "model_name": "openai-gpt-4o",
+      "model": "openai/gpt-4o",
+      "api_base": "https://api.openai.com/v1",
+      "api_key": ""
+    },
+    {
+      "model_name": "anthropic-sonnet",
+      "model": "anthropic/claude-sonnet-4.6",
+      "api_base": "https://api.anthropic.com/v1",
+      "api_key": ""
+    }
+  ],
+  "gateway": {
+    "host": "0.0.0.0",
+    "port": 18790,
+    "hot_reload": false
+  },
+  "tools": {
+    "web": {
+      "enabled": true,
+      "duckduckgo": {
+        "enabled": true,
+        "max_results": 5
+      }
+    },
+    "cron": {
+      "enabled": true,
+      "exec_timeout_minutes": 5,
+      "allow_command": true
+    },
+    "exec": {
+      "enabled": true,
+      "enable_deny_patterns": true,
+      "allow_remote": true,
+      "timeout_seconds": 60
+    },
+    "skills": {
+      "enabled": true,
+      "registries": {
+        "clawhub": {
+          "enabled": true,
+          "base_url": "https://clawhub.ai"
+        }
+      }
+    },
+    "read_file": {
+      "enabled": true,
+      "max_read_file_size": 65536
+    },
+    "write_file": {
+      "enabled": true
+    },
+    "list_dir": {
+      "enabled": true
+    }
+  },
+  "heartbeat": {
+    "enabled": true,
+    "interval": 30
+  }
+}
